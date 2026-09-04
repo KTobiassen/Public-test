@@ -1,0 +1,12 @@
+<EntityDescriptor xmlns="urn:oasis:names:tc:SAML:2.0:metadata"
+                  entityID="https://rehearsal-idp.invalid">
+  <IDPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+    <KeyDescriptor use="signing">
+      <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+        <ds:X509Data><ds:X509Certificate>MIIDFTCCAf2gAwIBAgIUBzH1N82pu7KeGRcgU9dzXwMpxe8wDQYJKoZIhvcNAQELBQAwGjEYMBYGA1UEAwwPcmVoZWFyc2FsLWlkcC0xMB4XDTI2MDkwNDAwMTU0MFoXDTI3MDkwNDAwMTU0MFowGjEYMBYGA1UEAwwPcmVoZWFyc2FsLWlkcC0xMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtlYr8M5rA8ca697puq4ahA39IygkOyhAFl58IRC3gJM7uTJigA1Oa6rjXiIHFLRz1+1tFaD7DQ7TnlG2LvtkAY2ZL5peQVG9RQao75tulHBfoOj+BPwuWvK2yJtwK7uIkfcuZ1CwJaBMQtIs1EwpRXxdZP5T6r22nmhzw7f2VvUHMK49WBuCxIovTtZT1Ddj8kj/ixdeH9Qx+P69ySbUTLykIx9pPFwC8dYJ5KiupDoPPtj/5woOCFYLwSxqc0yBzz3LqjpRJGFWr/sF+y2Czx8sZ9wM64g1P4EzSVEMYIuL8JQ2nadtaoJyOvdh2cagAn5KX8SaVuF69ID6bQ1ooQIDAQABo1MwUTAdBgNVHQ4EFgQUETHbO89D9nzry6kzynDMtOo9aw0wHwYDVR0jBBgwFoAUETHbO89D9nzry6kzynDMtOo9aw0wDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAmz8Kx3mgpNOGhKuI/81mWKBePrgVS6n2JQ4aFgFz4cbLNGuXVF+BCX9Y/iAoOUTdLYvCIVmKFFjRq+Ho7UMUeGTaxnZcD1JuTfLA3Jra82rXqYljsjrkZoDnulrFD8JNwoPBBJt+IpLpOh9pxe11T4c4Kbo1uhHe+ED3O3YNjnq/xUJClvk96BMQyacjtLB2lYbjaBTbLN8MgP9w1eeUDzMudmtXENK+weQ57RZyt/2AnU6wjc3XJJVXbJmMGwQyb5lpQ5TUyFj86d3mgYC4rsbzhdcoI7SBpnmpzIYfhkbxkFAUtRLPIgTzTxWsT9taUEZ3kk/5nbn73MP0Wp93Qw==</ds:X509Certificate></ds:X509Data>
+      </ds:KeyInfo>
+    </KeyDescriptor>
+    <SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect"
+                         Location="https://rehearsal-idp.invalid/sso"/>
+  </IDPSSODescriptor>
+</EntityDescriptor>
